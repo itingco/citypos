@@ -1,0 +1,71 @@
+.form {
+    -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 255, 42, 0.75);
+    -moz-box-shadow: 0px 0px 10px 0px rgba(0, 255, 42, 0.75);
+    box-shadow: 0px 0px 10px 0px rgba(0, 255, 42, 0.75);
+    padding: 0 15px 15px 15px;
+    transition: .5s;
+    border-radius: 10px;
+}
+
+.form.disabled {
+    -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
+}
+
+.list-search {
+    position: absolute;
+    border: 1px solid rgba(122, 122, 122, 0.356);
+    left: 6px;
+    right: 6px;
+    z-index: 10;
+    -webkit-box-shadow: 0px 1px 5px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 0px 1px 5px 0px rgba(0, 0, 0, 0.75);
+    box-shadow: 0px 1px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.list-item {
+    color: black;
+    display: block;
+    background: rgb(214, 214, 214);
+    border-bottom: 1px solid white;
+    padding: 10px 5px;
+}
+
+.list-item:last-child {
+    border-bottom: none;
+}
+
+.list-item.disabled {
+    color: black !important;
+}
+
+.list-item:link {
+    text-decoration: none;
+}
+
+.list-item:hover {
+    background: rgba(63, 63, 63, 0.75);
+    color: white;
+}
+
+/* Pointer Able */
+tr.point-able {
+    cursor: pointer;
+}
+
+/* View Image */
+.img {
+    border: 1px solid black;
+    margin: 10px;
+    height: 200px;
+    overflow: hidden !important;
+}
+
+#view-img {
+    width: 100%;
+}
+
+tr.stok-warning {
+    color: red !important;
+}
